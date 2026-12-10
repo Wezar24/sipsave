@@ -1,0 +1,19 @@
+{
+  "name": "Sipsave — Local Liquor & Tavern Deals",
+  "short_name": "Sipsave",
+  "description": "Compare local bottle store specials, tavern combos, and while-stocks-last deals near you in South Africa.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#b45309",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%23b45309'/%3E%3Ctext x='256' y='340' font-size='270' text-anchor='middle' fill='white'%3E%F0%9F%8D%BB%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
